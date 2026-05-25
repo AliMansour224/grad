@@ -1,12 +1,34 @@
 import os
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, ExecuteProcess, RegisterEventHandler
-from launch.conditions import IfCondition
+from launch.conditions import IfCondition, UnlessCondition
 from launch.event_handlers import OnProcessExit
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command, FindExecutable, LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
 from launch_ros.substitutions import FindPackageShare
+
+def get_gazebo_env():
+    env = os.environ.copy()
+    for key in [
+        'XDG_DATA_DIRS',
+        'GIO_MODULE_DIR',
+        'GTK_PATH',
+        'GTK_EXE_PREFIX',
+        'LOCPATH',
+        'GDK_BACKEND_VSCODE_SNAP_ORIG',
+        'GIO_MODULE_DIR_VSCODE_SNAP_ORIG',
+        'GTK_PATH_VSCODE_SNAP_ORIG',
+        'LOCPATH_VSCODE_SNAP_ORIG',
+        'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG',
+        'XDG_DATA_DIRS_VSCODE_SNAP_ORIG',
+        'VSCODE_GIT_ASKPASS_MAIN',
+        'VSCODE_GIT_ASKPASS_NODE',
+    ]:
+        env.pop(key, None)
+    return env
+
 
 def generate_launch_description():
     # Declare arguments
@@ -37,21 +59,21 @@ def generate_launch_description():
     declared_arguments.append(
         DeclareLaunchArgument(
             "start_rviz",
-            default_value="true",
+            default_value="false",
             description="Start RViz2 automatically with this launch file.",
         )
     )
     declared_arguments.append(
         DeclareLaunchArgument(
             "enable_slam",
-            default_value="true",
+            default_value="false",
             description="Enable SLAM Toolbox for mapping",
         )
     )
     declared_arguments.append(
         DeclareLaunchArgument(
             "enable_nav2",
-            default_value="true",
+            default_value="false",
             description="Enable Navigation2",
         )
     )
@@ -82,14 +104,20 @@ def generate_launch_description():
 
     # Get URDF via xacro
     robot_description_content = Command([
-        PathJoinSubstitution([FindExecutable(name="xacro")], " "),
+        FindExecutable(name="xacro"),
+        " ",
         PathJoinSubstitution([
             FindPackageShare("warehouse_robot_simulation"),
             "urdf",
             "warehouse_robot.gazebo.xacro"
         ])
     ])
-    robot_description = {"robot_description": robot_description_content}
+    robot_description = {
+        "robot_description": ParameterValue(
+            robot_description_content,
+            value_type=str,
+        )
+    }
 
     # Robot State Publisher
     robot_state_publisher_node = Node(
@@ -134,19 +162,28 @@ def generate_launch_description():
 
     # Gazebo
     gazebo = ExecuteProcess(
-        cmd=[['gz', 'sim', '-v', '4', '-r', world]],  # Using Gazebo Ignition (gz sim) for ROS2
+        cmd=[FindExecutable(name='gz'), 'sim', '-v', '4', '-r', world],  # Using Gazebo Ignition (gz sim) for ROS2
         output='screen',
+        condition=IfCondition(gui),
+        env=get_gazebo_env(),
+    )
+
+    gazebo_headless = ExecuteProcess(
+        cmd=[FindExecutable(name='gz'), 'sim', '-v', '4', '-r', world, '--headless-rendering'],
+        output='screen',
+        condition=UnlessCondition(gui),
+        env=get_gazebo_env(),
     )
 
     # Spawn the robot in Gazebo
     spawn_entity = Node(
-        package='gazebo_ros',
-        executable='spawn_entity.py',
-        arguments=['-entity', 'warehouse_robot',
+        package='ros_gz_sim',
+        executable='create',
+        arguments=['-name', 'warehouse_robot',
+                   '-string', robot_description_content,
                    '-x', '0.0',
                    '-y', '0.0',
-                   '-z', '0.1',
-                   '-topic', 'robot_description'],
+                   '-z', '0.1'],
         output='screen',
     )
 

@@ -1,0 +1,84 @@
+[0.009s] Invoking command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ali/grad/grad/warehouse_robot_ws/src/warehouse_robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation
+[0.025s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.250s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.259s] -- Found warehouse_robot: 0.0.1 (/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake)
+[0.263s] -- Found ros_gz_sim: 1.0.22 (/opt/ros/jazzy/share/ros_gz_sim/cmake)
+[0.322s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.340s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.357s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.375s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.461s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.464s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.578s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.601s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.634s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.881s] -- Found ros2_control: 4.44.0 (/opt/ros/jazzy/share/ros2_control/cmake)
+[0.885s] -- Found ros2_controllers: 4.39.0 (/opt/ros/jazzy/share/ros2_controllers/cmake)
+[0.888s] -- Found joint_state_broadcaster: 4.39.0 (/opt/ros/jazzy/share/joint_state_broadcaster/cmake)
+[1.306s] -- Found diff_drive_controller: 4.39.0 (/opt/ros/jazzy/share/diff_drive_controller/cmake)
+[1.355s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.356s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.357s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.405s] -- Found slam_toolbox: 2.8.4 (/opt/ros/jazzy/share/slam_toolbox/cmake)
+[1.564s] -- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[1.566s] -- Found OGRE
+[1.566s] --   static     : OFF
+[1.567s] --   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[1.567s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.567s] --   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media
+[1.567s] -- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[1.567s] -- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib
+[1.567s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[1.567s] -- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE
+[1.567s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.567s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[1.567s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.567s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[1.592s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[1.602s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[1.747s] -- Found X11: /usr/include   
+[1.747s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.838s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.838s] -- Looking for gethostbyname
+[1.916s] -- Looking for gethostbyname - found
+[1.916s] -- Looking for connect
+[1.997s] -- Looking for connect - found
+[1.998s] -- Looking for remove
+[2.087s] -- Looking for remove - found
+[2.087s] -- Looking for shmat
+[2.181s] -- Looking for shmat - found
+[2.181s] -- Looking for IceConnectionNumber in ICE
+[2.279s] -- Looking for IceConnectionNumber in ICE - found
+[2.297s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[2.395s] -- Found nav2_bringup: 1.3.11 (/opt/ros/jazzy/share/nav2_bringup/cmake)
+[2.400s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[2.492s] -- Configuring done (2.5s)
+[2.498s] -- Generating done (0.0s)
+[2.502s] -- Build files have been written to: /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation
+[2.514s] Invoked command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation' returned '0': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ali/grad/grad/warehouse_robot_ws/src/warehouse_robot_simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation
+[2.516s] Invoking command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation -- -j10 -l10
+[2.564s] Invoked command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation' returned '0': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation -- -j10 -l10
+[2.566s] Invoking command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation
+[2.576s] -- Install configuration: ""
+[2.576s] -- Execute custom install script
+[2.576s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/warehouse_robot_simulation.launch.py
+[2.583s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/empty_warehouse.world
+[2.592s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/warehouse_robot.controller.yaml
+[2.604s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/warehouse_robot.gazebo.xacro
+[2.614s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/package.xml
+[2.628s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/ament_index/resource_index/package_run_dependencies/warehouse_robot_simulation
+[2.638s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/ament_index/resource_index/parent_prefix_path/warehouse_robot_simulation
+[2.646s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/environment/ament_prefix_path.sh
+[2.655s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/environment/ament_prefix_path.dsv
+[2.663s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/environment/path.sh
+[2.671s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/environment/path.dsv
+[2.678s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/local_setup.bash
+[2.689s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/local_setup.sh
+[2.698s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/local_setup.zsh
+[2.706s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/local_setup.dsv
+[2.717s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/package.dsv
+[2.726s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/ament_index/resource_index/packages/warehouse_robot_simulation
+[2.734s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/cmake/warehouse_robot_simulationConfig.cmake
+[2.744s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/cmake/warehouse_robot_simulationConfig-version.cmake
+[2.753s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation/share/warehouse_robot_simulation/package.xml
+[2.754s] Invoked command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation' returned '0': AMENT_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation

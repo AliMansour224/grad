@@ -1,0 +1,78 @@
+[0.000000] (-) TimerEvent: {}
+[0.000288] (warehouse_robot) JobQueued: {'identifier': 'warehouse_robot', 'dependencies': OrderedDict()}
+[0.000320] (warehouse_robot_simulation) JobQueued: {'identifier': 'warehouse_robot_simulation', 'dependencies': OrderedDict({'warehouse_robot': '/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot'})}
+[0.000359] (warehouse_robot) JobStarted: {'identifier': 'warehouse_robot'}
+[0.013726] (warehouse_robot) JobProgress: {'identifier': 'warehouse_robot', 'progress': 'cmake'}
+[0.014525] (warehouse_robot) Command: {'cmd': ['/usr/bin/cmake', '/home/ali/grad/grad/warehouse_robot_ws/src/warehouse_robot', '-DCMAKE_INSTALL_PREFIX=/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot'], 'cwd': '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/3214-6-ali_TIME13868403', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ali', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ali', 'OLDPWD': '/home/ali/grad/grad/warehouse_robot_ws', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2835', 'SYSTEMD_EXEC_PID': '3214', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '46162', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ali/grad/grad/warehouse_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ali', 'JOURNAL_STREAM': '9:23028', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ali', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ali:@/tmp/.ICE-unix/3164,unix/ali:/tmp/.ICE-unix/3164', 'INVOCATION_ID': '68772d29fd074976ba628575ad01d5cb', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.GSU8P3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:b85b5c8f-a9d5-47ed-bfad-74027de959d5', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.099766] (-) TimerEvent: {}
+[0.141272] (warehouse_robot) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.205726] (-) TimerEvent: {}
+[0.263661] (warehouse_robot) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.282760] (warehouse_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.306457] (-) TimerEvent: {}
+[0.358594] (warehouse_robot) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.365671] (warehouse_robot) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.368056] (warehouse_robot) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.368803] (warehouse_robot) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.378284] (warehouse_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.406763] (-) TimerEvent: {}
+[0.457590] (warehouse_robot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.464770] (warehouse_robot) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.464928] (warehouse_robot) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.465323] (warehouse_robot) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.487909] (warehouse_robot) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.507098] (-) TimerEvent: {}
+[0.600315] (warehouse_robot) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.607626] (-) TimerEvent: {}
+[0.707559] (warehouse_robot) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.707739] (-) TimerEvent: {}
+[0.759517] (warehouse_robot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.771957] (warehouse_robot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.791245] (warehouse_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.808133] (-) TimerEvent: {}
+[0.810999] (warehouse_robot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.893363] (warehouse_robot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.896579] (warehouse_robot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.908230] (-) TimerEvent: {}
+[0.982914] (warehouse_robot) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.999277] (warehouse_robot) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.009003] (-) TimerEvent: {}
+[1.021405] (warehouse_robot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.109585] (-) TimerEvent: {}
+[1.112253] (warehouse_robot) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[1.132987] (warehouse_robot) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.179065] (warehouse_robot) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[1.209884] (-) TimerEvent: {}
+[1.210139] (warehouse_robot) StdoutLine: {'line': b'-- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[1.217079] (warehouse_robot) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.20 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[1.310133] (-) TimerEvent: {}
+[1.350650] (warehouse_robot) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[1.366576] (warehouse_robot) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[1.368561] (warehouse_robot) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.368710] (warehouse_robot) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.371452] (warehouse_robot) StdoutLine: {'line': b'-- Found laser_geometry: 2.7.2 (/opt/ros/jazzy/share/laser_geometry/cmake)\n'}
+[1.377996] (warehouse_robot) StdoutLine: {'line': b'-- Found image_transport: 5.1.7 (/opt/ros/jazzy/share/image_transport/cmake)\n'}
+[1.389768] (warehouse_robot) StdoutLine: {'line': b'-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)\n'}
+[1.407159] (warehouse_robot) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:22 (find_package):\n'}
+[1.407356] (warehouse_robot) StderrLine: {'line': b'  By not providing "Findudev.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[1.407400] (warehouse_robot) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "udev", but\n'}
+[1.407434] (warehouse_robot) StderrLine: {'line': b'  CMake did not find one.\n'}
+[1.407466] (warehouse_robot) StderrLine: {'line': b'\n'}
+[1.407499] (warehouse_robot) StderrLine: {'line': b'  Could not find a package configuration file provided by "udev" with any of\n'}
+[1.407531] (warehouse_robot) StderrLine: {'line': b'  the following names:\n'}
+[1.407560] (warehouse_robot) StderrLine: {'line': b'\n'}
+[1.407590] (warehouse_robot) StderrLine: {'line': b'    udevConfig.cmake\n'}
+[1.407620] (warehouse_robot) StderrLine: {'line': b'    udev-config.cmake\n'}
+[1.407649] (warehouse_robot) StderrLine: {'line': b'\n'}
+[1.407678] (warehouse_robot) StderrLine: {'line': b'  Add the installation prefix of "udev" to CMAKE_PREFIX_PATH or set\n'}
+[1.407707] (warehouse_robot) StderrLine: {'line': b'  "udev_DIR" to a directory containing one of the above files.  If "udev"\n'}
+[1.407736] (warehouse_robot) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[1.407788] (warehouse_robot) StderrLine: {'line': b'  installed.\n'}
+[1.407821] (warehouse_robot) StderrLine: {'line': b'\n'}
+[1.407851] (warehouse_robot) StderrLine: {'line': b'\x1b[0m\n'}
+[1.407881] (warehouse_robot) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.410737] (-) TimerEvent: {}
+[1.418060] (warehouse_robot) CommandEnded: {'returncode': 1}
+[1.418741] (warehouse_robot) JobEnded: {'identifier': 'warehouse_robot', 'rc': 1}
+[1.429100] (warehouse_robot_simulation) JobSkipped: {'identifier': 'warehouse_robot_simulation'}
+[1.429132] (-) EventReactorShutdown: {}

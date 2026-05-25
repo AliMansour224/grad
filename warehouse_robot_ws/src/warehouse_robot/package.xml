@@ -20,25 +20,12 @@
   <depend>laser_geometry</depend>
   <depend>image_transport</depend>
   <depend>cv_bridge</depend>
-  <depend>udev</depend>
-  <depend>eigen3</depend>
 
   <!-- Dependencies for Python nodes -->
   <exec_depend>rclpy</exec_depend>
-  <exec_depend>std_msgs</exec_depend>
-  <exec_depend>sensor_msgs</exec_depend>
-  <exec_depend>geometry_msgs</exec_depend>
-  <exec_depend>nav_msgs</exec_depend>
-  <exec_depend>tf2</exec_depend>
-  <exec_depend>tf2_ros</exec_depend>
-  <exec_depend>tf2_geometry_msgs</exec_depend>
-  <exec_depend>laser_geometry</exec_depend>
-  <exec_depend>image_transport</exec_depend>
-  <exec_depend>cv_bridge</exec_depend>
 
   <!-- Dependencies for computer vision -->
   <exec_depend>vision_msgs</exec_depend>
-  <exec_depend>opencv-python</exec_depend>  # This might need to be installed via pip
   <!-- Note: torch and ultralytics are Python pip packages, not ROS2 packages -->
 
   <!-- Launch dependencies -->
@@ -51,7 +38,6 @@
   <depend>nav2_common</depend>
   <depend>nav2_costmap_2d</depend>
   <depend>nav2_core</depend>
-  <depend>nav2_robot</depend>
   <depend>nav2_lifecycle_manager</depend>
   <depend>nav2_planner</depend>
   <depend>nav2_controller</depend>

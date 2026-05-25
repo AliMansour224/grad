@@ -1,0 +1,31 @@
+[0.015s] Invoking command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot -- -j10 -l10
+[0.068s] Invoked command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot -- -j10 -l10
+[0.078s] Invoking command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot
+[0.086s] -- Install configuration: ""
+[0.086s] -- Execute custom install script
+[0.086s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/warehouse_robot_control.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/odometry_node.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/teleop_keyboard.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/ultrasonic_avoidance.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/yolo_detector.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/warehouse_robot.launch.py
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/config/nav2_params.yaml
+[0.087s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/config/slam_params.yaml
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/urdf/warehouse_robot.urdf.xacro
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.xml
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/package_run_dependencies/warehouse_robot
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/parent_prefix_path/warehouse_robot
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.sh
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.dsv
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.sh
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.dsv
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.bash
+[0.088s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.sh
+[0.089s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.zsh
+[0.089s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.dsv
+[0.089s] -- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.dsv
+[0.097s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/packages/warehouse_robot
+[0.097s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig.cmake
+[0.097s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig-version.cmake
+[0.097s] -- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.xml
+[0.098s] Invoked command in '/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot_simulation:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot

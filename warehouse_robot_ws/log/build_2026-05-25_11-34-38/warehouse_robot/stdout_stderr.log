@@ -1,0 +1,27 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/warehouse_robot_control.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/odometry_node.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/teleop_keyboard.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/ultrasonic_avoidance.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/lib/warehouse_robot/yolo_detector.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/warehouse_robot.launch.py
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/config/nav2_params.yaml
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/config/slam_params.yaml
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/urdf/warehouse_robot.urdf.xacro
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.xml
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/package_run_dependencies/warehouse_robot
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/parent_prefix_path/warehouse_robot
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.sh
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.dsv
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.bash
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.sh
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.zsh
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.dsv
+-- Symlinking: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.dsv
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/packages/warehouse_robot
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig.cmake
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig-version.cmake
+-- Up-to-date symlink: /home/ali/grad/grad/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.xml

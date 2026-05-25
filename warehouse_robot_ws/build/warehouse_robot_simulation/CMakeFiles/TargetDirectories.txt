@@ -1,0 +1,9 @@
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/uninstall.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/warehouse_robot_simulation_uninstall.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/test.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/edit_cache.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/rebuild_cache.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/list_install_components.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/install.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/install/local.dir
+/home/ali/grad/grad/warehouse_robot_ws/build/warehouse_robot_simulation/CMakeFiles/install/strip.dir
