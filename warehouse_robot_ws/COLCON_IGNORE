@@ -1,0 +1,2 @@
+This file is ignored by colcon because the package is intended to be built in a ROS2 environment (Ubuntu 24.04 with ROS2 Jazzy).
+Please follow the instructions in BUILD_AND_RUN.md to build and run the package in the appropriate environment.

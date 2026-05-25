@@ -1,0 +1,37 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+      ros__parameters:
+        left_wheel_names: ['left_wheel_joint']
+        right_wheel_names: ['right_wheel_joint']
+        wheel_separation: 0.3
+        wheel_radius: 0.05
+        wheel_separation_multiplier: 1.0
+        wheel_radius_multiplier: 1.0
+        # Odometry settings
+        odom_frame_id: odom
+        base_frame_id: base_link
+        enable_odom_tf: true
+        # Velocity and acceleration limits
+        linear:
+          x:
+            has_velocity_limits: true
+            max_velocity: 0.5  # m/s
+            min_velocity: -0.5 # m/s
+            has_acceleration_limits: true
+            max_acceleration: 0.5 # m/s^2
+            min_acceleration: -0.5 # m/s^2
+        angular:
+          z:
+            has_velocity_limits: true
+            max_velocity: 1.0  # rad/s
+            min_velocity: -1.0 # rad/s
+            has_acceleration_limits: true
+            max_acceleration: 0.5 # rad/s^2
+            min_acceleration: -0.5 # rad/s^2

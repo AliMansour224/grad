@@ -1,0 +1,205 @@
+# Warehouse Robot Navigation2 Parameters
+# This file contains common parameters for the navigation stack.
+
+# Common parameters for all nodes
+amcl:
+  ros__parameters:
+    use_sim_time: false
+    alpha1: 0.2
+    alpha2: 0.2
+    alpha3: 0.2
+    alpha4: 0.2
+    alpha5: 0.2
+    base_frame_id: "base_link"
+    beam_skip_distance: 0.5
+    beam_skip_error_threshold: 0.9
+    beam_skip_output_threshold: 0.3
+    beam_skip_threshold: 0.3
+    do_beamskip: false
+    global_frame_id: "map"
+    lambda_short: 0.1
+    laser_likelihood_max_dist: 2.0
+    laser_max_range: 10.0
+    laser_max_beams: 30
+    laser_min_range: 0.5
+    laser_model_type: "likelihood_field"
+    max_beams: 60
+    max_particles: 2000
+    min_particles: 500
+    odom_frame_id: "odom"
+    pf_err: 0.05
+    pf_zd: 0.05
+    recovery_alpha_fast: 0.0
+    recovery_alpha_slow: 0.0
+    resample_interval: 1
+    robot_pose_ekf: false
+    sbt_std: 0.1
+    transform_tolerance: 1.0
+    update_min_a: 0.2
+    update_min_d: 0.25
+    update_min_e: 0.05
+    update_min_f: 0.1
+    lasermatch_verbose: false
+
+# BT Navigator
+bt_navigator:
+  ros__parameters:
+    use_sim_time: false
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /odom
+    battery_topic: ""
+    voltage_topic: ""
+    default_bt_xml_filename: "navigate_w_replanning_and_recovery.xml"
+    plugin_lib_names:
+      - nav2_compute_path_to_pose_action_bt_node
+      - nav2_compute_path_through_poses_action_bt_node
+      - nav2_follow_path_action_bt_node
+      - nav2_back_up_action_bt_node
+      - nav2_spin_action_bt_node
+      - nav2_wait_action_bt_node
+      - nav2_clear_costmap_service_bt_node
+      - nav2_is_stuck_condition_bt_node
+      - nav2_goal_reached_condition_bt_node
+      - nav2_goal_updated_condition_bt_node
+      - nav2_initial_pose_received_condition_bt_node
+      - nav2_time_expired_condition_bt_node
+      - nav2_distance_traveled_condition_bt_node
+      - nav2_single_trigger_bt_node
+      - nav2_controller_cancel_bt_node
+      - nav2_path_longer_on_approach_bt_node
+      - nav2_cost_approach_bt_node
+      - nav2_wait_cancel_bt_node
+      - nav2_spin_cancel_bt_node
+      - nav2_back_up_cancel_bt_node
+      - nav2_planner_cancel_bt_node
+      - nav2_smoother_cancel_bt_node
+    # For warehouse robot, we might adjust these
+    # We can add custom BT nodes if needed, but for now using default.
+
+# Controller Server
+controller_server:
+  ros__parameters:
+    use_sim_time: false
+    controller_frequency: 20.0
+    controller_plugins: ["FollowPath"]
+    # Plugin specific parameters
+    FollowPath:
+      ros__parameters:
+        use_sim_time: false
+        desired_linear_vel: 0.5
+        lookahead_distance: 0.6
+        lookahead_time: 1.0
+        max_allowed_time_to_collision: 1.5
+        pose_cov_eq_tr: 0.5
+        rotate_to_heading_allowance: 0.314
+        slow_down_distance: 0.5
+        slow_down_factor: 0.5
+        stop_time_threshold: 10.0
+        velocity_timeout: 1.0
+        min_approach_linear_velocity: 0.05
+
+# Planner Server
+planner_server:
+  ros__parameters:
+    use_sim_time: false
+    planner_plugins: ["GridBased"]
+    GridBased:
+      ros__parameters:
+        use_sim_time: false
+        tolerance: 0.5
+        use_astar: false
+        allow_unknown: true
+
+# Smoother Server
+smoother_server:
+  ros__parameters:
+    use_sim_time: false
+    smoother_plugins: ["simple_smoother"]
+    simple_smoother:
+      ros__parameters:
+        use_sim_time: false
+        radius: 0.3
+        max_iterations: 1000
+        weight_filter: 0.2
+        weight_smooth: 0.2
+
+# Behavior Tree Navigator
+bt_navigator:
+  ros__parameters:
+    use_sim_time: false
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /odom
+    # ... (same as above, but we can adjust if needed)
+
+# Waypoint Follower
+waypoint_follower:
+  ros__parameters:
+    use_sim_time: false
+    loop_rate: 20
+    stop_on_failure: false
+    waypoint_task_executor_plugin: "wait_at_waypoint"
+    wait_at_waypoint:
+      ros__parameters:
+        use_sim_time: false
+        enabled: true
+        waypoint_pause_duration: 200
+
+# Velocity Smoother
+velocity_smoother:
+  ros__parameters:
+    use_sim_time: false
+    smoothing_frequency: 20.0
+    scale_velocities: false
+    feedback: "OPEN_LOOP"
+    # Feedback options: "OPEN_LOOP", "PID", "MPC"
+    # For warehouse robot, we might use PID for better control
+    feedback: "PID"
+    # PID parameters
+    pid_vel_x: 5.0, 0.0, 0.0
+    pid_vel_y: 5.0, 0.0, 0.0
+    pid_vel_theta: 2.0, 0.0, 0.0
+    # Velocity limits
+    max_vel_x: 0.5
+    min_vel_x: -0.5
+    max_vel_y: 0.0
+    min_vel_y: 0.0
+    max_vel_theta: 1.0
+    min_vel_theta: -1.0
+    # Acceleration limits
+    max_accel_x: 0.5
+    min_accel_x: -0.5
+    max_accel_y: 0.0
+    min_accel_y: 0.0
+    max_accel_theta: 0.5
+    min_accel_theta: -0.5
+    # Jerk limits
+    max_jerk_x: 1.0
+    min_jerk_x: -1.0
+    max_jerk_y: 0.0
+    min_jerk_y: 0.0
+    max_jerk_theta: 1.0
+    min_jerk_theta: -1.0
+    # Odom odom topic
+    odom_topic: /odom
+    # Velocity topic
+    vel_topic: /cmd_vel
+    # Feedback topics
+    feedback_odom_topic: /odom
+    feedback_vel_topic: /cmd_vel
+
+# Lifecycle Manager
+lifecycle_manager:
+  ros__parameters:
+    use_sim_time: false
+    autostart: true
+    node_names:
+      - controller_server
+      - smoother_server
+      - planner_server
+      - behavior_server
+      - bt_navigator
+      - waypoint_follower
+      - velocity_smoother
+      - amcl

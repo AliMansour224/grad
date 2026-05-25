@@ -1,0 +1,60 @@
+# Slam Toolbox Parameters for Warehouse Robot
+# Using online_async mode for SLAM
+
+odom_frame: odom
+base_link: base_link
+scan_topic: /scan
+map_frame: map
+
+# Solver settings
+solver_plugin: solver_plugins::CeresSolver
+ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+ceres_preconditioner: SCHUR_JACOBI
+ceres_trust_strategy: LEVENBERG_MARQUARDT
+ceres_dogleg_type: TRADITIONAL_DOGLEG
+ceres_loss_function: None
+
+# Sensor processing
+map_update_interval: 5.0
+resolution: 0.05
+max_laser_range: 20.0
+minimum_time_interval: 0.5
+transform_timeout: 0.2
+tf_buffer_duration: 30.0
+
+# Loop closure settings
+loop_match_dense_thres: 0.1
+loop_match_vacuum_thres: 0.3
+loop_match_minimum_complexity: 0.0
+use_pc_loop_detect: false
+use_imu_loop_detector: true
+
+# Correlation settings
+correlation_search_space_dimension: 0.5
+correlation_search_space_resolution: 0.01
+correlation_search_space_smear: 0.001
+
+# Scan matching settings
+scan_block_search_space_dimension: 0.5
+scan_block_search_space_resolution: 0.01
+scan_block_search_space_smear: 0.001
+
+# Motion model settings
+minimum_travel_distance: 0.5
+minimum_travel_heading: 0.5
+
+# RF2O settings (for scan matching)
+rf2o_odometry_from_topic: false
+rf2o_odom_topic: /odom
+rf2o_laser_topic: /scan
+rf2o_map_topic: /map
+rf2o_base_frame: base_link
+rf2o_odom_frame: odom
+rf2o_pub_map_every_msec: 2000
+rf2o_pub_odom_every_msec: 100
+rf2o_kappa: 0
+rf2o_b sigma: 0.05
+
+# Debug settings
+debug_logging: false
+throttle_scans: 1

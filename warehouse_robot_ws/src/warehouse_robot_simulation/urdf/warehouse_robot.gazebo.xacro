@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<robot name="warehouse_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Include the original URDF from the warehouse_robot package -->
+  <xacro:include filename="$(find warehouse_robot)/urdf/warehouse_robot.urdf.xacro" />
+
+  <!-- Add Gazebo ros2_control plugin -->
+  <gazebo>
+    <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+      <robotNamespace>/</robotNamespace>
+    </plugin>
+  </gazebo>
+
+  <!-- Optional: Add a lidar sensor plugin if you want to simulate lidar in Gazebo -->
+  <!-- Note: This is an example. You may need to adjust based on your lidar model. -->
+  <!-- We are adding a ray sensor for the lidar on the laser_frame -->
+  <gazebo reference="laser_frame">
+    <sensor type="ray" name="lidar_sensor">
+      <update_rate>10.0</update_rate>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>720</samples>
+            <resolution>1</resolution>
+            <min_angle>-1.5708</min_angle>
+            <max_angle>1.5708</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.05</min>
+          <max>30.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </ray>
+      <plugin name="gazebo_ros_lidar_controller" filename="libgazebo_ros_lidar.so">
+        <topicName>/scan</topicName>
+        <frameName>laser_frame</frameName>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <!-- Optional: Add a camera sensor plugin -->
+  <gazebo reference="camera_frame">
+    <sensor type="camera" name="camera_sensor">
+      <update_rate>30.0</update_rate>
+      <camera>
+        <horizontal_fov>1.047</horizontal_fov> <!-- 60 degrees -->
+        <image>
+          <width>640</width>
+          <height>480</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>8.0</far>
+        </clip>
+      </camera>
+      <plugin name="gazebo_ros_camera_controller" filename="libgazebo_ros_camera.so">
+        <topicName>/camera/image_raw</topicName>
+        <frameName>camera_frame</frameName>
+        <hackBaseline>0.07</hackBaseline>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <!-- Optional: Add an IMU sensor plugin -->
+  <gazebo reference="imu_frame">
+    <sensor type="imu" name="imu_sensor">
+      <update_rate>100.0</update_rate>
+      <imu>
+        <angular_velocity>
+          <x>0</x>
+          <y>0</y>
+          <z>0</z>
+        </angular_velocity>
+        <linear_acceleration>
+          <x>0</x>
+          <y>0</y>
+          <z>0</z>
+        </linear_acceleration>
+      </imu>
+      <plugin name="gazebo_ros_imu_controller" filename="libgazebo_ros_imu.so">
+        <topicName>/imu</topicName>
+        <frameName>imu_frame</frameName>
+      </plugin>
+    </sensor>
+  </gazebo>
+
+  <!-- Note: We are not adding ultrasonic sensors in Gazebo for simplicity, but you could add ray sensors for them. -->
+  <!-- The encoders are handled by the ros2_control diff_drive_controller which will publish joint states. -->
+
+</robot>

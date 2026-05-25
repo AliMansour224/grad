@@ -1,0 +1,62 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Displays:
+      - Name: LaserScan
+        Class: rviz_default_plugins/LaserScan
+        Enabled: true
+        Topic: /scan
+        Queue size: 10
+        Color: 255; 255; 0
+        Alpha: 1.0
+        Size: 0.05
+      - Name: Image
+        Class: rviz_default_plugins/Image
+        Enabled: true
+        Topic: /yolo/debug_image
+        Queue size: 1
+      - Name: Map
+        Class: rviz_default_plugins/Map
+        Enabled: true
+        Topic: /map
+        Queue size: 1
+      - Name: RobotModel
+        Class: rviz_default_plugins/RobotModel
+        Enabled: true
+        Robot Description: robot_description
+        TF Prefix:
+        Visual Enabled: true
+        Collision Enabled: false
+      - Name: TF
+        Class: rviz_default_plugins/TF
+        Enabled: true
+        Frame Timeout: 15
+        Marker Scale: 0.5
+        Show Arrows: true
+        Show Axes: true
+        Show Names: true
+  - Class: rviz_common/Views
+    Name: Views
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Distance: 3
+      Enable Stereo Rendering:
+        Stereo Eye Distance: 0.06
+        Focal Length: 1
+        Focal Point: 0.5
+        Vertical Offsets: 0
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 1
+      Pitch: 0.6084060478210449
+      Yaw: 0.800799548625946
+  - Class: rvc/ToolBar
+    Name: ToolBar
+  - Class: rvc/MenuBar
+    Name: MenuBar
+  - Class: rvc/StatusBar
+    Name: StatusBar
+  - Class: rvc/HelpBrowser
+    Name: HelpBrowser
